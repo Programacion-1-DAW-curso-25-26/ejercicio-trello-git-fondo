@@ -8,17 +8,19 @@ public class Temperatura {
         this.unidad = unidad;
     }
 
+    // 1 F = -17,2 C
     public double convertirACelsius() {
-        // TODO: implementar conversión si la unidad es F
-        return 0;
+        double resultado = valor * -17.2;
+        return resultado;
     }
 
+    // 1 C = 33.8 F
     public double convertirAFahrenheit() {
-        // TODO: implementar conversión si la unidad es C
-        return 0;
+        double resultado = valor * 33.8;
+        return resultado;
     }
 
     public String mostrar() {
-        return valor + " " + unidad;
+        return "Tenemos un valor de: " +  valor + " de la unidad: " + unidad;
     }
 }

@@ -11,7 +11,12 @@ public class PanelDePruebas {
     }
 
     public static void probarTemperatura() {
-        // TODO: crear objetos y mostrar resultados
+        Temperatura temperatura1 = new Temperatura(5, "F");
+        Temperatura temperatura2 = new Temperatura(5, "C");
+        System.out.println(temperatura1.mostrar());
+        System.out.println(temperatura1.convertirACelsius());
+        System.out.println(temperatura2.mostrar());
+        System.out.println(temperatura2.convertirAFahrenheit());
     }
 
     public static void probarContador() {
